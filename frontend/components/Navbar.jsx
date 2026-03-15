@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { ThemeToggle } from "@/components/theme-toogle";
 import { Button } from "./ui/button";
 import { Stethoscope } from "lucide-react";
-// import Profile from "@/components/Profile";
+import Profile from "@/components/Profile";
 // import { useAppDispatch, useAppSelector } from "@/lib/store/hooks/index";
 // import { setSessions, addSession } from "@/lib/store/features/sessionSlice";
 
@@ -63,9 +63,11 @@ export default function Navbar() {
                 <div className=" flex items-center gap-5">
                     <ThemeToggle />
 
-                    <Button asChild className="font-mono font-semibold rounded-3xl bg-neutral-100/20 hover:bg-neutral-100/10 border text-neutral-700 dark:text-neutral-100">
+                    <Profile />
+
+                    {/* <Button asChild className="font-mono font-semibold rounded-3xl bg-neutral-100/20 hover:bg-neutral-100/10 border text-neutral-700 dark:text-neutral-100">
                         <Link href="/login">Sign In</Link>
-                    </Button>
+                    </Button> */}
                 </div>
             </div>
         </nav>

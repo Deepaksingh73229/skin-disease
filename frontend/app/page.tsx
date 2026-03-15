@@ -5,6 +5,7 @@ import Image from "next/image";
 import { ArrowRight, ScanLine, Activity, MapPin, BrainCircuit, ShieldCheck, Stethoscope, FlaskConical } from "lucide-react";
 
 import heroImage from "@/public/hero-image.svg"
+import Footer from "@/components/Footer";
 
 export default function HomePage() {
   return (
@@ -140,21 +141,11 @@ export default function HomePage() {
                 </div>
               </div>
             </div>
-
           </div>
         </section>
-
       </main>
 
-      {/* Required CSS for the Scanner Animation */}
-      <style dangerouslySetInnerHTML={{
-        __html: `
-        @keyframes scan {
-          0%, 100% { transform: tranneutralY(0); opacity: 0; }
-          10%, 90% { opacity: 1; }
-          50% { transform: tranneutralY(300px); }
-        }
-      `}} />
+      <Footer/>
     </div>
   );
 }
