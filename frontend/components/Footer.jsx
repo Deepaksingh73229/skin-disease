@@ -1,5 +1,4 @@
-import { MapPin, Activity, Heart, Globe, ArrowUpRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Activity, Globe, ArrowUpRight } from "lucide-react";
 
 export default function Footer() {
   return (
