@@ -1,36 +1,3 @@
-Let me explore the codebase to understand the project thoroughly before writing the README.  
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/main.py)
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/frontend/package.json)
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/routes/predict_route.py#1-1), lines 1 to 80
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/services/inference.py#1-1), lines 1 to 80
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/pyproject.toml)
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/routes/google_auth_route.py#1-1), lines 1 to 80
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/routes/hospital_route.py#1-1), lines 1 to 80
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/routes/feedback_route.py#1-1), lines 1 to 60
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/core/database.py)
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/newTrain.py#1-1), lines 1 to 60
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/newTrain.py#60-60), lines 60 to 100
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/frontend/app/page.tsx#1-1), lines 1 to 60
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/frontend/app/page.tsx#60-60), lines 60 to 151
-
-Read [](file:///s%3A/Programming%20Materials/projects/skin-disease/server/services/hospital.py#1-1), lines 1 to 80
-
-Now I have a thorough understanding of the project. Here's the README:
-
-```markdown
 <div align="center">
 
 <img src="frontend/public/hero-image.svg" alt="DermAI Logo" width="120" height="120" />
@@ -395,24 +362,3 @@ This project is licensed under the MIT License.
 <div align="center">
 Built with ❤️ using Next.js, FastAPI, and TensorFlow
 </div>
-```
-
-This README covers:
-- **Badges** for quick tech-stack identification
-- **Feature table** with emoji icons
-- **ASCII architecture diagram** showing data flow
-- **Model architecture table** describing the CNN
-- **Full setup guide** for both frontend and backend
-- **API reference** with request/response examples
-- **Tech stack tables** for both layers
-- **22 supported disease classes** in a clean two-column layout
-- **Medical disclaimer**This README covers:
-- **Badges** for quick tech-stack identification
-- **Feature table** with emoji icons
-- **ASCII architecture diagram** showing data flow
-- **Model architecture table** describing the CNN
-- **Full setup guide** for both frontend and backend
-- **API reference** with request/response examples
-- **Tech stack tables** for both layers
-- **22 supported disease classes** in a clean two-column layout
-- **Medical disclaimer**
